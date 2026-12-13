@@ -121,6 +121,11 @@
           "minLength": 1,
           "description": "Reason supplied by the caller for forcing OCR. Describe the observed features or test rule. The reason does not establish a page class or processing history."
         },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Why the producer of the stored page chose its route, as the producer reports it, for example no_layout_blocks when ATR found nothing on the page. Optional."
+        },
         "warnings": {
           "type": "array",
           "description": "Non-blocking warnings for this page. possible_caption_loss means the pipeline could not verify that ATR retained a digital caption. Continue processing and deliver the result.",
